@@ -1,0 +1,10 @@
+{
+  // ESA Pages build artifacts configuration
+  // 让平台知道要发布哪个静态产物目录
+  "assets": {
+    "directory": "dist"
+  }
+
+
+}
+
