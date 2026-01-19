@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Global resume template base ===== */
+:root {
+  --primary: #0e5aa7;
+  --font-heading: 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-body: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --section-gap: 16px;
+  --name-size: 26px;
+}
+
+.resume {
+  @apply text-[12px] leading-[1.45] bg-white text-gray-900 shadow-sm;
+  font-family: var(--font-body);
+  box-sizing: border-box;
+}
+.resume h1,
+.resume h2 {
+  font-family: var(--font-heading);
+}
+.resume h1 {
+  font-size: var(--name-size);
+}
+.resume section {
+  margin-bottom: var(--section-gap);
+}
+
+/* section title helper (left bar) */
+.section-title-bar {
+  @apply flex items-center gap-2 mb-1;
+}
+.section-title-bar::before {
+  content: "";
+  @apply block h-3 w-1;
+  background: var(--primary);
+}
+
+/* print adjustments */
+@media print {
+  body { background: #fff; }
+  .resume { box-shadow: none !important; }
+  .print-hidden { display: none !important; }
+  a, span { color:#000 !important; }
+}
